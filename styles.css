@@ -637,6 +637,38 @@ body {
   gap: 0.75rem;
 }
 
+.social-icons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 0.75rem;
+}
+
+.social-icon-btn {
+  width: 52px;
+  height: 52px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  border: 1px solid var(--border-neon);
+  background: rgba(0, 240, 255, 0.06);
+  color: var(--cyan);
+  transition: transform 0.2s, box-shadow 0.25s, background 0.25s, border-color 0.25s;
+}
+
+.social-icon-btn svg {
+  width: 24px;
+  height: 24px;
+}
+
+.social-icon-btn:hover {
+  transform: translateY(-3px);
+  background: rgba(0, 240, 255, 0.16);
+  border-color: var(--cyan);
+  box-shadow: 0 0 18px rgba(0, 240, 255, 0.4);
+}
+
 .form-group {
   margin-bottom: 1rem;
 }
