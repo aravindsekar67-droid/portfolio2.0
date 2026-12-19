@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arvindh Kumar S | Aspiring Embedded Systems Engineer</title>
+  <meta name="description" content="Portfolio of Arvindh Kumar S — Aspiring Embedded Systems Engineer & 3rd Year B.E. ECE student at Velammal Engineering College, Chennai." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Orbitron:wght@500;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 3D Cyberpunk Canvas Background -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="grid-overlay" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">[</span>AKS<span class="logo-slash"> // </span>ECE<span class="logo-bracket">]</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#sih-demo" class="nav-link">SIH Demo</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="status-dot"></span>
+            AVAILABLE FOR INTERNSHIPS &amp; PROJECTS
+          </div>
+          <h1 class="hero-title glitch" data-text="Arvindh Kumar S">Arvindh Kumar S</h1>
+          <p class="hero-role">Aspiring Embedded Systems Engineer</p>
+          <p class="hero-subtitle">
+            3rd Year B.E. Electronics &amp; Communication Engineering<br />
+            <span class="highlight-cyan">Velammal Engineering College</span> &bull; Chennai, Tamil Nadu
+          </p>
+          <div class="typing-line">
+            <span class="mono-prompt">&gt;_</span>
+            <span id="typing-text"></span><span class="cursor">|</span>
+          </div>
+          <p class="hero-bio">
+            I am an ECE student passionate about embedded systems, electronics, IoT, and robotics. I enjoy developing practical solutions by combining hardware and software.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hud-frame">
+            <span class="hud-corner tl"></span>
+            <span class="hud-corner tr"></span>
+            <span class="hud-corner bl"></span>
+            <span class="hud-corner br"></span>
+            <div class="photo-wrapper">
+              <img src="assets/profile.jpg" alt="Arvindh Kumar S" class="profile-photo" />
+              <div class="photo-scan"></div>
+            </div>
+            <div class="hud-label">SYS.ID // ARVINDH_KUMAR_S</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Education Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 // PROFILE</span>
+          <h2 class="section-title">About &amp; Education</h2>
+        </div>
+        <div class="about-grid">
+          <div class="glass-card reveal">
+            <h3 class="card-heading">Who I Am</h3>
+            <p class="card-text">
+              I am a 3rd-year Electronics and Communication Engineering student at Velammal Engineering College, Chennai. My core interest lies in bridging hardware and software—building real-world embedded systems, IoT sensor networks, and robotics prototypes.
+            </p>
+          </div>
+          <div class="glass-card edu-card reveal">
+            <span class="edu-badge">EDUCATION</span>
+            <h3 class="card-heading">B.E. Electronics &amp; Communication Engineering</h3>
+            <p class="edu-college">Velammal Engineering College</p>
+            <p class="edu-meta">3rd Year &bull; Chennai, Tamil Nadu</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 // ARSENAL</span>
+          <h2 class="section-title">Technical Skills</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="glass-card skill-group reveal">
+            <h3 class="card-heading">Programming</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">C</span>
+              <span class="skill-pill">Python (Basics)</span>
+              <span class="skill-pill">Java (Basics)</span>
+            </div>
+          </div>
+          <div class="glass-card skill-group reveal">
+            <h3 class="card-heading">3D &amp; Design</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">Blender</span>
+            </div>
+          </div>
+          <div class="glass-card skill-group reveal">
+            <h3 class="card-heading">Hardware &amp; Embedded</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">ESP32</span>
+              <span class="skill-pill">Arduino Nano</span>
+              <span class="skill-pill">RFID</span>
+              <span class="skill-pill">MPU6050</span>
+              <span class="skill-pill">DS18B20</span>
+              <span class="skill-pill">MAX9814</span>
+              <span class="skill-pill">PCB Prototyping</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 // BUILDS</span>
+          <h2 class="section-title">Featured Projects</h2>
+        </div>
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="glass-card project-card tilt-card reveal" data-project="smart-belt">
+            <div class="project-top">
+              <span class="project-year">FEATURED // IOT + AI</span>
+              <h3 class="project-title">SMART-BELT AI</h3>
+              <p class="project-role">Role: Webcam development, YOLO-based rupture detection &amp; dashboard development</p>
+            </div>
+            <p class="project-desc">
+              Intelligent real-time monitoring and prediction of conveyor belt joint rupture and damage in iron ore mining using IoT sensors, camera inspection, and AI.
+            </p>
+            <div class="tech-tags">
+              <span>ESP32</span><span>YOLO</span><span>Flask</span><span>MySQL</span><span>RFID</span>
+            </div>
+            <button class="btn btn-sm btn-outline open-modal" data-project="smart-belt">View Details</button>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="glass-card project-card tilt-card reveal" data-project="smart-glove">
+            <div class="project-top">
+              <span class="project-year">3RD YEAR // EMBEDDED</span>
+              <h3 class="project-title">SMART GLOVE</h3>
+              <p class="project-role">Role: Hardware connection developer</p>
+            </div>
+            <p class="project-desc">
+              Directional guidance system using buzzer alerts. Detects Left (1 beep), Right (2 beeps), and Up (3 beeps) movements via Arduino Nano.
+            </p>
+            <div class="tech-tags">
+              <span>Arduino Nano</span><span>Buzzer</span><span>PCB</span><span>Embedded C</span>
+            </div>
+            <button class="btn btn-sm btn-outline open-modal" data-project="smart-glove">View Details</button>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="glass-card project-card tilt-card reveal" data-project="doomsday-ai">
+            <div class="project-top">
+              <span class="project-year">SOFTWARE // SECURITY</span>
+              <h3 class="project-title">Doomsday AI</h3>
+              <p class="project-role">Role: Software developer</p>
+            </div>
+            <p class="project-desc">
+              Privacy-conscious system for detecting digital payment scams before money is sent, analyzing messages, URLs, QR metadata, and behavioral patterns.
+            </p>
+            <div class="tech-tags">
+              <span>Scam Detection</span><span>Risk Analysis</span><span>Software</span>
+            </div>
+            <div class="card-actions">
+              <button class="btn btn-sm btn-outline open-modal" data-project="doomsday-ai">View Details</button>
+              <a href="https://aravindsekar67-droid.github.io/saveethahack/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Live Demo</a>
+              <a href="https://github.com/aravindsekar67-droid/saveethahack" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">GitHub</a>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="glass-card project-card tilt-card reveal" data-project="wavelength">
+            <div class="project-top">
+              <span class="project-year">2ND YEAR // SOFTWARE</span>
+              <h3 class="project-title">Wavelength Calculation</h3>
+              <p class="project-role">Role: Software implementation</p>
+            </div>
+            <p class="project-desc">
+              Software-based wavelength calculation project developed during the 2nd year of B.E. Electronics &amp; Communication Engineering.
+            </p>
+            <div class="tech-tags">
+              <span>Software</span><span>ECE</span>
+            </div>
+            <button class="btn btn-sm btn-outline open-modal" data-project="wavelength">View Details</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIH Video Showcase -->
+    <section class="section" id="sih-demo">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 // HACKATHON</span>
+          <h2 class="section-title">SIH Project Showcase</h2>
+        </div>
+        <div class="glass-card video-card reveal">
+          <div class="video-header">
+            <span class="status-dot"></span>
+            <span class="mono-label">SMART INDIA HACKATHON (SIH) // HARDWARE &amp; SOFTWARE DEMO</span>
+          </div>
+          <div class="video-frame">
+            <video controls preload="metadata" class="sih-video">
+              <source src="assets/sih-demo.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05 // TIMELINE</span>
+          <h2 class="section-title">Experience</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-content">
+              <span class="timeline-tag">2.5+ YEARS</span>
+              <h3 class="card-heading">Logistics Field</h3>
+              <p class="card-text">Working Experience</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-content">
+              <span class="timeline-tag">INTERNSHIP // 24.11.2026 – 10.12.2026</span>
+              <h3 class="card-heading">Koyambedu TTRO Plant (VA TECH WABAG LTD.)</h3>
+              <p class="card-text">Intern — 45 MLD TTRO Plant, Koyambedu</p>
+              <div class="cert-preview">
+                <img src="assets/internship-certificate.jpg" alt="VA TECH WABAG Internship Certificate" class="cert-thumb" id="open-cert" />
+                <button class="btn btn-sm btn-outline" id="open-cert-btn" type="button">View Certificate</button>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-content">
+              <span class="timeline-tag">IN-PLANT TRAINING // 07.05.2026 – 20.05.2026</span>
+              <h3 class="card-heading">Trios Technologies Pvt Ltd</h3>
+              <p class="card-text">In-Plant Training — Embedded System</p>
+              <div class="cert-preview">
+                <img src="assets/trios-certificate.jpg" alt="Trios Technologies In-Plant Training Certificate" class="cert-thumb" id="open-trios-cert" />
+                <button class="btn btn-sm btn-outline" id="open-trios-cert-btn" type="button">View Certificate</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">06 // CONNECT</span>
+          <h2 class="section-title">Get In Touch</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="glass-card contact-info reveal">
+            <h3 class="card-heading">Direct Channels</h3>
+            <div class="contact-item">
+              <span class="contact-label">EMAIL</span>
+              <div class="email-row">
+                <a href="mailto:arvindhsekar67@gmail.com" class="contact-link">arvindhsekar67@gmail.com</a>
+                <button class="btn btn-sm btn-outline" id="copy-email" type="button">Copy</button>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">LINKEDIN</span>
+              <a href="https://www.linkedin.com/in/arvindh-kumar-s-27baa2353?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="contact-link">linkedin.com/in/arvindh-kumar-s</a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">GITHUB</span>
+              <a href="https://github.com/aravindsekar67-droid" target="_blank" rel="noopener noreferrer" class="contact-link">github.com/aravindsekar67-droid</a>
+            </div>
+          </div>
+
+          <form class="glass-card contact-form reveal" id="contact-form" novalidate>
+            <h3 class="card-heading">Send a Message</h3>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your Name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Your message..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Transmit Message</button>
+            <p class="form-status" id="form-status" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Arvindh Kumar S &bull; Chennai, Tamil Nadu</p>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true">
+    <div class="modal-box glass-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+      <span class="section-tag" id="modal-tag">PROJECT</span>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-role" id="modal-role"></p>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
